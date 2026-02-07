@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Project Reads English IV - Quarter 4</title>
+
+<style>
+body{
+  font-family: Arial, sans-serif;
+  margin:0;
+  background:#f6fff6;
+}
+
+.center-screen{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  text-align:center;
+}
+
+h1{
+  font-size:60px;
+  color:#2c3e50;
+  margin-bottom:40px;
+}
+
+.play-now{
+  background:#4fc3f7;
+  color:white;
+  font-size:28px;
+  padding:20px 60px;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+}
+
+.week-content{
+  max-width:900px;
+  margin:auto;
+  padding:20px;
+}
+
+.week{ display:none; }
+
+h2{
+  font-size:32px;
+  color:#2c3e50;
+}
+
+h3{
+  font-size:24px;
+}
+
+.story{
+  background:#e8f5e9;
+  padding:20px;
+  border-radius:10px;
+  font-size:20px;
+  text-align:justify;
+  line-height:1.6;
+}
+
+button{
+  display:block;
+  width:100%;
+  margin:8px 0;
+  padding:14px;
+  font-size:20px;
+  cursor:pointer;
+}
+
+.feedback{
+  font-size:20px;
+  font-weight:bold;
+}
+
+.score{
+  font-size:22px;
+  font-weight:bold;
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- START SCREEN -->
+<div id="startScreen" class="center-screen">
+  <h1>Project Reads English IV<br>Quarter 4</h1>
+  <button class="play-now" onclick="startGame()">Play Now</button>
+</div>
+
+<div id="gameContent" class="week-content" style="display:none;">
+
+<!-- WEEK 1 -->
+<div class="week" id="week1">
+<h2>Week 1: Parts of a Short Story</h2>
+
+<p class="story">
+Barney is a Maine Coon cat who lives with his owner Amy. One day, Barney followed Amy into the basement. Suddenly, the door closed and Barney was trapped inside. Amy looked everywhere for Barney until she heard his soft meow. With patience and courage, Amy rescued Barney. The experience taught them to stay calm and always think positively during difficult times.
+</p>
+
+<h3>1. Who are the main characters in the story?</h3>
+<button onclick="checkAnswer(1,'A')">A. Barney and Amy</button>
+<button onclick="checkAnswer(1,'B')">B. Cat</button>
+<button onclick="checkAnswer(1,'C')">C. Dog</button>
+<button onclick="checkAnswer(1,'D')">D. None of the above</button>
+<p class="feedback" id="feedback1"></p>
+
+<h3>2. What kind of cat is Barney?</h3>
+<button onclick="checkAnswer(2,'A')">A. Persian cat</button>
+<button onclick="checkAnswer(2,'B')">B. Pit bull</button>
+<button onclick="checkAnswer(2,'C')">C. Maine Coon</button>
+<button onclick="checkAnswer(2,'D')">D. K9</button>
+<p class="feedback" id="feedback2"></p>
+
+<h3>3. Where does the story take place?</h3>
+<button onclick="checkAnswer(3,'A')">A. Playground</button>
+<button onclick="checkAnswer(3,'B')">B. Zoo</button>
+<button onclick="checkAnswer(3,'C')">C. Basement</button>
+<button onclick="checkAnswer(3,'D')">D. Backyard</button>
+<p class="feedback" id="feedback3"></p>
+
+<h3>4. What problem do the characters face?</h3>
+<button onclick="checkAnswer(4,'A')">A. The cat fell in the river</button>
+<button onclick="checkAnswer(4,'B')">B. The cat was trapped</button>
+<button onclick="checkAnswer(4,'C')">C. The cat was very ill</button>
+<button onclick="checkAnswer(4,'D')">D. All of the above</button>
+<p class="feedback" id="feedback4"></p>
+
+<h3>5. What is the lesson of the story?</h3>
+<button onclick="checkAnswer(5,'A')">A. Be brave and always think positive</button>
+<button onclick="checkAnswer(5,'B')">B. Always tell the truth</button>
+<button onclick="checkAnswer(5,'C')">C. Don’t make a mess</button>
+<button onclick="checkAnswer(5,'D')">D. Be generous</button>
+<p class="feedback" id="feedback5"></p>
+
+<div class="score" id="score1" style="display:none;"></div>
+<button onclick="resetWeek(1)">Answer Again</button>
+<button onclick="showWeek(2)">Continue to Week 2</button>
+</div>
+
+<!-- WEEK 2 -->
+<div class="week" id="week2">
+<h2>Week 2: Parts of the Plot</h2>
+
+<p class="story">
+Sammy and his friends love recess time. Every day, they go to the playground to play kickball. They divide themselves into two teams. During one game, Marie brought a ball that Sammy wanted to use. In the end, Sammy suggested that everyone should play together and share.
+</p>
+
+<h3>1. What do Sammy and his friends do at recess?</h3>
+<button onclick="checkAnswer(6,'A')">A. Eat their snacks</button>
+<button onclick="checkAnswer(6,'B')">B. Do their assignments</button>
+<button onclick="checkAnswer(6,'C')">C. Play kickball</button>
+<button onclick="checkAnswer(6,'D')">D. All of the above</button>
+<p class="feedback" id="feedback6"></p>
+
+<h3>2. Where do they play kickball?</h3>
+<button onclick="checkAnswer(7,'A')">A. School covered court</button>
+<button onclick="checkAnswer(7,'B')">B. Playground</button>
+<button onclick="checkAnswer(7,'C')">C. Gymnasium</button>
+<button onclick="checkAnswer(7,'D')">D. Backyard</button>
+<p class="feedback" id="feedback7"></p>
+
+<h3>3. How many teams do they have?</h3>
+<button onclick="checkAnswer(8,'A')">A. 2</button>
+<button onclick="checkAnswer(8,'B')">B. 3</button>
+<button onclick="checkAnswer(8,'C')">C. 4</button>
+<button onclick="checkAnswer(8,'D')">D. 5</button>
+<p class="feedback" id="feedback8"></p>
+
+<h3>4. What does Marie have?</h3>
+<button onclick="checkAnswer(9,'A')">A. Egg sandwich</button>
+<button onclick="checkAnswer(9,'B')">B. Ball</button>
+<button onclick="checkAnswer(9,'C')">C. Chocolate</button>
+<button onclick="checkAnswer(9,'D')">D. Cheeseburger</button>
+<p class="feedback" id="feedback9"></p>
+
+<h3>5. What does Sammy suggest?</h3>
+<button onclick="checkAnswer(10,'A')">A. Eat together</button>
+<button onclick="checkAnswer(10,'B')">B. Play together</button>
+<button onclick="checkAnswer(10,'C')">C. Skip classes</button>
+<button onclick="checkAnswer(10,'D')">D. None of the above</button>
+<p class="feedback" id="feedback10"></p>
+
+<div class="score" id="score2" style="display:none;"></div>
+<button onclick="resetWeek(2)">Answer Again</button>
+<button onclick="showWeek(3)">Continue to Week 3</button>
+</div>
+
+<!-- WEEK 3 -->
+<div class="week" id="week3">
+<h2>Week 3: Sequencing Events</h2>
+
+<p class="story">
+Jose Rizal was born in Calamba, Laguna. Because of his love for reading and writing, he went to Spain in 1882 to continue his studies. He wrote two important books that helped Filipinos realize the importance of freedom. In 1896, he became a national hero because of his dedication to the Philippines.
+</p>
+
+<h3>1. Where was Jose Rizal born?</h3>
+<button onclick="checkAnswer(11,'A')">A. Cavite</button>
+<button onclick="checkAnswer(11,'B')">B. Batangas</button>
+<button onclick="checkAnswer(11,'C')">C. Luneta</button>
+<button onclick="checkAnswer(11,'D')">D. Calamba, Laguna</button>
+<p class="feedback" id="feedback11"></p>
+
+<h3>2. What does Jose Rizal love?</h3>
+<button onclick="checkAnswer(12,'A')">A. His pet dog</button>
+<button onclick="checkAnswer(12,'B')">B. His country</button>
+<button onclick="checkAnswer(12,'C')">C. His neighbor</button>
+<button onclick="checkAnswer(12,'D')">D. Reading and writing</button>
+<p class="feedback" id="feedback12"></p>
+
+<h3>3. When did Rizal go to Spain?</h3>
+<button onclick="checkAnswer(13,'A')">A. 1882</button>
+<button onclick="checkAnswer(13,'B')">B. 1883</button>
+<button onclick="checkAnswer(13,'C')">C. 1884</button>
+<button onclick="checkAnswer(13,'D')">D. 1885</button>
+<p class="feedback" id="feedback13"></p>
+
+<h3>4. Why did Rizal write two important books?</h3>
+<button onclick="checkAnswer(14,'A')">A. To be famous</button>
+<button onclick="checkAnswer(14,'B')">B. To help Filipinos realize freedom</button>
+<button onclick="checkAnswer(14,'C')">C. To be a leader</button>
+<button onclick="checkAnswer(14,'D')">D. All of the above</button>
+<p class="feedback" id="feedback14"></p>
+
+<h3>5. Why did Rizal become a national hero?</h3>
+<button onclick="checkAnswer(15,'A')">A. Parents’ legacy</button>
+<button onclick="checkAnswer(15,'B')">B. Books he wrote</button>
+<button onclick="checkAnswer(15,'C')">C. Dedication to the country</button>
+<button onclick="checkAnswer(15,'D')">D. All of the above</button>
+<p class="feedback" id="feedback15"></p>
+
+<div class="score" id="score3" style="display:none;"></div>
+<p class="score">🎉 You completed Weeks 1–3!</p>
+</div>
+
+</div>
+
+<script>
+const answers={
+1:'A',2:'C',3:'C',4:'B',5:'A',
+6:'C',7:'B',8:'A',9:'B',10:'B',
+11:'D',12:'D',13:'A',14:'B',15:'C'
+};
+
+let userAnswers={};
+
+function startGame(){
+document.getElementById('startScreen').style.display='none';
+document.getElementById('gameContent').style.display='block';
+showWeek(1);
+}
+
+function speak(text){
+if('speechSynthesis' in window){
+speechSynthesis.speak(new SpeechSynthesisUtterance(text));
+}
+}
+
+function checkAnswer(q,c){
+userAnswers[q]=c;
+let fb=document.getElementById('feedback'+q);
+if(c===answers[q]){
+fb.textContent='✅ Correct!';
+fb.style.color='green';
+speak('Correct');
+}else{
+fb.textContent='❌ Try again';
+fb.style.color='red';
+speak('Try again');
+}
+}
+
+function resetWeek(w){
+let s=(w-1)*5+1,e=w*5;
+for(let i=s;i<=e;i++){
+document.getElementById('feedback'+i).textContent='';
+delete userAnswers[i];
+}
+}
+
+function showWeek(w){
+for(let i=1;i<=3;i++){
+document.getElementById('week'+i).style.display='none';
+}
+document.getElementById('week'+w).style.display='block';
+}
+</script>
+
+</body>
+</html>
